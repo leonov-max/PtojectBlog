@@ -1,0 +1,92 @@
+.logo {
+    height: 100px;
+}
+
+.header {
+    padding: 15px;
+    text-align: center;
+    background-color: bisque;
+}
+
+.card {
+    background-color: dimgray;
+    margin: 0 auto;
+
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.header {
+    margin-bottom: 50px;
+text-shadow: 40px 11px 6px rgba(0,0,0,0.57);
+}
+
+.card {
+    background-color: dimgray;
+    margin: 0 auto;
+
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.header {
+    margin-bottom: 50px;
+   box-shadow: 101px 122px 202px 104px rgba(0,0,0,0.83);
+-webkit-box-shadow: 101px 122px 202px 104px rgba(0,0,0,0.83);
+-moz-box-shadow: 101px 122px 202px 104px rgba(0,0,0,0.83); 
+}
+
+.card {
+    background-color: dimgray;
+    margin: 0 auto;
+
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.header {
+    margin-bottom: 50px;
+    
+}
+
+.footer {
+background-color: blue;
+padding: 50px;
+
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+.social {
+    width: 80px; 
+    height: 80px;
+    background-color: beige;
+    display: inline-block;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    transform: 0.5s;
+}
+
+body {
+     font-family: "Science Gothic", sans-serif;
+}
